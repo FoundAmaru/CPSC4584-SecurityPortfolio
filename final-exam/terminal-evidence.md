@@ -177,7 +177,7 @@ _init
 ## 12 Reverse engineering
 12.Command:  strings evidence/pharma.elf | grep -E "https://|/tmp/"
 
-12. Output:
+12.Output:
     https://node-d3w7f9r6.example.invalid/update
     /tmp/.d3w7f9r6.pid
 
