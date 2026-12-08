@@ -27,8 +27,6 @@ Exam ID: MHS-F26-D3W7F9R6
     355996 192.0.2.115 GET /appointments?last_name=%27%20UNION%20SELECT%20NULL%2C1203%2CNULL%20-- HTTP/1.1
     190402 192.0.2.70 GET /appointments?last_name=Smith HTTP/1.1
     412099 192.0.2.77 GET /appointments?last_name=Jones%27%20-- HTTP/1.1
-    Cahroni-academy@webshell:~/saved_files$ ^C
-    Cahroni-academy@webshell:~/saved_files$ python3 -c "import urllib.parse; print(urllib.parse.unquote(open('evidence/access.log').read()))" > decoded.log
 
 09.Command: python3 -c "import urllib.parse; print(urllib.parse.unquote(open('evidence/access.log').read()))" > decoded.log
 09.Command: cat decoded.log
